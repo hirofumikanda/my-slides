@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html#はじめに",
+    "href": "index.html#はじめに",
+    "title": "My Awesome Map Slides",
+    "section": "はじめに",
+    "text": "はじめに\nにゃんと！Quartoでスライドが作れちゃうにゃ。\n\nMarkdownで書ける\nコードも埋め込める\nWebだけで見られて軽快"
+  },
+  {
+    "objectID": "index.html#箇条書きの段階表示",
+    "href": "index.html#箇条書きの段階表示",
+    "title": "My Awesome Map Slides",
+    "section": "箇条書きの段階表示",
+    "text": "箇条書きの段階表示\n\n1つめ\n2つめ\n3つめ"
+  },
+  {
+    "objectID": "index.html#段スライドセクション",
+    "href": "index.html#段スライドセクション",
+    "title": "My Awesome Map Slides",
+    "section": "2段スライド（セクション）",
+    "text": "2段スライド（セクション）\nその1\n内容A\nその2\n内容B"
+  }
+]
