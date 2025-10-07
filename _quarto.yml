@@ -1,0 +1,13 @@
+project:
+  type: website
+  output-dir: docs   # ← GitHub Pages の "docs" で配信しやすい
+
+format:
+  revealjs:
+    slide-number: true        # スライド番号表示
+    transition: fade          # 切替アニメ
+    code-copy: true           # コードのコピー・ボタン
+    theme: [default, custom.scss]  # 後述のカスタムCSSを併用可
+    incremental: true         # 箇条書きを順次表示（フラグメント）
+
+# 必要に応じてサイト全体のナビ等を追加できるにゃ

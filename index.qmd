@@ -1,0 +1,24 @@
+---
+title: "My Awesome Map Slides"
+author: "Kan-chan"
+format: revealjs
+---
+
+## はじめに
+にゃんと！Quartoでスライドが作れちゃうにゃ。
+
+- Markdownで書ける
+- コードも埋め込める
+- Webだけで見られて軽快
+
+## 箇条書きの段階表示
+- 1つめ
+- 2つめ
+- 3つめ
+
+## 2段スライド（セクション）
+### その1
+内容A
+
+### その2
+内容B

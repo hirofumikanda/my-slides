@@ -1,0 +1,8 @@
+/*-- scss:defaults --*/
+// 変数の上書き（例）
+$presentation-font-size-root: 32px; // 全体の基準文字サイズ
+
+/*-- scss:rules --*/
+// 通常のCSS/SCSSルール
+.reveal h2 { font-weight: 800; }
+.reveal p  { line-height: 1.6; }
